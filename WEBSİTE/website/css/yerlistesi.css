@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #10e052;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #0cc446;
+}
+
+.banner {
+    background-color: #bef29b;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+/* İstatistik Kutuları */
+.stats-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    border-bottom: 4px solid #38b01c;
+}
+
+.stat-num {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: #238c0e;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #555;
+    font-weight: 600;
+}
+
+/* Sadece CSS Kategori Filtresi */
+input[type="radio"] {
+    display: none;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-buttons label {
+    background-color: #ffffff;
+    border: 2px solid #38b01c;
+    color: #222;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-buttons label:hover {
+    background-color: #e6f9e2;
+}
+
+/* Seçili Buton Stili */
+#filtre-tumu:checked ~ .filter-buttons label[for="filtre-tumu"],
+#filtre-plaj:checked ~ .filter-buttons label[for="filtre-plaj"],
+#filtre-tarih:checked ~ .filter-buttons label[for="filtre-tarih"],
+#filtre-doga:checked ~ .filter-buttons label[for="filtre-doga"],
+#filtre-sehir:checked ~ .filter-buttons label[for="filtre-sehir"] {
+    background-color: #38b01c;
+    color: #ffffff;
+}
+
+/* Filtreleme Mantığı */
+#filtre-plaj:checked ~ .places-grid .place-card:not(.plaj),
+#filtre-tarih:checked ~ .places-grid .place-card:not(.tarih),
+#filtre-doga:checked ~ .places-grid .place-card:not(.doga),
+#filtre-sehir:checked ~ .places-grid .place-card:not(.sehir) {
+    display: none;
+}
+
+/* Kart Izgarası */
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.place-card {
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.place-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.place-card-header {
+    background-color: #38b01c;
+    color: #ffffff;
+    padding: 12px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.badge {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.place-card-body {
+    padding: 20px;
+    flex: 1;
+}
+
+.place-card-body p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.place-card-footer {
+    background-color: #d0d0d0;
+    padding: 10px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.place-card-footer span:first-child {
+    color: #e69500;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .stats-bar {
+        grid-template-columns: 1fr;
+    }
+}
+/* Karanlık Mod Buton Stili */
+#mod-buton {
+    background-color: #222;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Aktifken Uygulanacak Stiller */
+.karanlik {
+    background-color: #1C2B24;
+    color: #ffffff;
+}
+
+.karanlik header {
+    background-color: #111a16;
+}
+
+.karanlik #mod-buton {
+    background-color: #f4f6f5;
+    color: #000000;
+}

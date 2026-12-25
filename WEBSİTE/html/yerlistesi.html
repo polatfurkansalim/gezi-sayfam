@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gezi Sayfam - Yer Listesi</title>
+    <link rel="stylesheet" href="../css/yerlistesi.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">ANA SAYFA</a>
+            <a href="harita.html">HARİTA</a>
+            <a href="yerlistesi.html">YER LİSTESİ</a>
+            <a href="hakkimda.html">HAKKIMDA</a>
+            <a href="index.html#iletisim">İLETİŞİM</a>
+            <a href="profil.html">PROFİL</a>
+        </nav>
+    </header>
+
+    <div class="banner">YER LİSTESİ & GEZİ GÜNLÜKLERİ</div>
+
+    <div class="container">
+        <!-- Üst İstatistik Kutuları -->
+        <div class="stats-bar">
+            <div class="stat-box">
+                <span class="stat-num">18</span>
+                <span class="stat-label">Gezilen Mekan</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">15</span>
+                <span class="stat-label">Farklı Şehir</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">4.9 ★</span>
+                <span class="stat-label">Ortalama Deneyim</span>
+            </div>
+        </div>
+
+        <!-- Sadece CSS ile Çalışan Kategori Filtresi -->
+        <input type="radio" name="kategori" id="filtre-tumu" checked>
+        <input type="radio" name="kategori" id="filtre-plaj">
+        <input type="radio" name="kategori" id="filtre-tarih">
+        <input type="radio" name="kategori" id="filtre-doga">
+        <input type="radio" name="kategori" id="filtre-sehir">
+
+        <div class="filter-buttons">
+            <label for="filtre-tumu">Tümü (18)</label>
+            <label for="filtre-plaj">Plaj & Deniz</label>
+            <label for="filtre-tarih">Tarihi Yerler</label>
+            <label for="filtre-doga">Doğa & Yayla</label>
+            <label for="filtre-sehir">Şehir & Kültür</label>
+        </div>
+
+        <!-- 18 Adet Gezi Kartı -->
+        <div class="places-grid">
+            <!-- Kart 1 -->
+            <div class="place-card plaj">
+                <div class="place-card-header">
+                    <span>Antalya • Kaş</span>
+                    <span class="badge">Plaj & Deniz</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Ahmet Yılmaz</p>
+                    <p><strong>GEZİLEN YER:</strong> Kaputaş Plajı</p>
+                    <p><strong>FİKİR:</strong> Suyu turkuaz ve çok berrak, kalabalık olmadan sabah erken saatlerde gidilmeli.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Yaz</span>
+                </div>
+            </div>
+
+            <!-- Kart 2 -->
+            <div class="place-card doga">
+                <div class="place-card-header">
+                    <span>Nevşehir • Göreme</span>
+                    <span class="badge">Doğa & Yayla</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Zeynep Kaya</p>
+                    <p><strong>GEZİLEN YER:</strong> Kapadokya</p>
+                    <p><strong>FİKİR:</strong> Gün doğumunda balon manzarası ve peri bacaları arasında yürüyüş inanılmazdı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: İlkbahar / Sonbahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 3 -->
+            <div class="place-card tarih">
+                <div class="place-card-header">
+                    <span>İstanbul • Fatih</span>
+                    <span class="badge">Tarihi Yerler</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Mehmet Demir</p>
+                    <p><strong>GEZİLEN YER:</strong> Ayasofya</p>
+                    <p><strong>FİKİR:</strong> Tarihi atmosferi ve kubbe mimarisi büyüleyici, mutlaka yerinde görülmeli.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Her Mevsim</span>
+                </div>
+            </div>
+
+            <!-- Kart 4 -->
+            <div class="place-card doga">
+                <div class="place-card-header">
+                    <span>Denizli • Pamukkale</span>
+                    <span class="badge">Doğa & Yayla</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Elif Arslan</p>
+                    <p><strong>GEZİLEN YER:</strong> Pamukkale Travertenleri</p>
+                    <p><strong>FİKİR:</strong> Bembeyaz teraslarda gün batımını izlemek eşsiz bir deneyimdi.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Bahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 5 -->
+            <div class="place-card tarih">
+                <div class="place-card-header">
+                    <span>İzmir • Selçuk</span>
+                    <span class="badge">Tarihi Yerler</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Canberk Özkan</p>
+                    <p><strong>GEZİLEN YER:</strong> Efes Antik Kenti</p>
+                    <p><strong>FİKİR:</strong> Celsus Kütüphanesi ve antik tiyatro çok iyi korunmuş, şapka almayı unutmayın.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Nisan - Mayıs</span>
+                </div>
+            </div>
+
+            <!-- Kart 6 -->
+            <div class="place-card doga">
+                <div class="place-card-header">
+                    <span>Trabzon • Çaykara</span>
+                    <span class="badge">Doğa & Yayla</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Seda Yıldız</p>
+                    <p><strong>GEZİLEN YER:</strong> Uzungöl</p>
+                    <p><strong>FİKİR:</strong> Sislerin dağların arasından süzülüşü ve temiz yayla havası ruhu dinlendiriyor.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★☆</span>
+                    <span>En İyi: Yaz</span>
+                </div>
+            </div>
+
+            <!-- Kart 7 -->
+            <div class="place-card plaj">
+                <div class="place-card-header">
+                    <span>Muğla • Fethiye</span>
+                    <span class="badge">Plaj & Deniz</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Burak Çelik</p>
+                    <p><strong>GEZİLEN YER:</strong> Ölüdeniz & Kelebekler Vadisi</p>
+                    <p><strong>FİKİR:</strong> Babadağ'dan yamaç paraşütü yapıp denizi yukarıdan izlemek hayatımın en iyi anıydı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Haziran - Eylül</span>
+                </div>
+            </div>
+
+            <!-- Kart 8 -->
+            <div class="place-card tarih">
+                <div class="place-card-header">
+                    <span>Şanlıurfa • Haliliye</span>
+                    <span class="badge">Tarihi Yerler</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Deniz Aksoy</p>
+                    <p><strong>GEZİLEN YER:</strong> Göbeklitepe</p>
+                    <p><strong>FİKİR:</strong> Tarihin sıfır noktasında 12 bin yıllık taşları görmek insanı derinden etkiliyor.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: İlkbahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 9 -->
+            <div class="place-card sehir">
+                <div class="place-card-header">
+                    <span>Mardin • Artuklu</span>
+                    <span class="badge">Şehir & Kültür</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Melis Aydın</p>
+                    <p><strong>GEZİLEN YER:</strong> Eski Mardin Sokakları</p>
+                    <p><strong>FİKİR:</strong> Taş evler, Mezopotamya ovası manzarası ve süryani kahvesi mutlaka denenmeli.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Sonbahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 10 -->
+            <div class="place-card doga">
+                <div class="place-card-header">
+                    <span>Rize • Çamlıhemşin</span>
+                    <span class="badge">Doğa & Yayla</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Emre Şahin</p>
+                    <p><strong>GEZİLEN YER:</strong> Ayder & Pokut Yaylası</p>
+                    <p><strong>FİKİR:</strong> Bulut denizinin üzerinde uyanmak ve mıhlama yemek için kesinlikle gidilmeli.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Temmuz - Ağustos</span>
+                </div>
+            </div>
+
+            <!-- Kart 11 -->
+            <div class="place-card plaj">
+                <div class="place-card-header">
+                    <span>Çanakkale • Bozcaada</span>
+                    <span class="badge">Plaj & Deniz</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> İrem Koç</p>
+                    <p><strong>GEZİLEN YER:</strong> Ayazma Plajı & Polente</p>
+                    <p><strong>FİKİR:</strong> Rüzgar güllerinin altında gün batımı ve buz gibi Ege suyu harikaydı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Yaz</span>
+                </div>
+            </div>
+
+            <!-- Kart 12 -->
+            <div class="place-card tarih">
+                <div class="place-card-header">
+                    <span>Adıyaman • Kahta</span>
+                    <span class="badge">Tarihi Yerler</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Kaan Kurt</p>
+                    <p><strong>GEZİLEN YER:</strong> Nemrut Dağı</p>
+                    <p><strong>FİKİR:</strong> Devasa heykellerin arasında güneşin doğuşunu izlemek için gece yola çıkmaya değer.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Mayıs - Eylül</span>
+                </div>
+            </div>
+
+            <!-- Kart 13 -->
+            <div class="place-card doga">
+                <div class="place-card-header">
+                    <span>Bolu • Merkez</span>
+                    <span class="badge">Doğa & Yayla</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Aslı Öztürk</p>
+                    <p><strong>GEZİLEN YER:</strong> Yedigöller Milli Parkı</p>
+                    <p><strong>FİKİR:</strong> Sonbaharda sarı, turuncu ve kızıl yaprakların göle yansıması tablo gibiydi.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Ekim - Kasım</span>
+                </div>
+            </div>
+
+            <!-- Kart 14 -->
+            <div class="place-card sehir">
+                <div class="place-card-header">
+                    <span>Karabük • Safranbolu</span>
+                    <span class="badge">Şehir & Kültür</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Mert Polat</p>
+                    <p><strong>GEZİLEN YER:</strong> Tarihi Safranbolu Evleri</p>
+                    <p><strong>FİKİR:</strong> Arnavut kaldırımlı sokaklarda yürürken zamanda yolculuk yapmış gibi hissediyorsunuz.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★☆</span>
+                    <span>En İyi: İlkbahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 15 -->
+            <div class="place-card tarih">
+                <div class="place-card-header">
+                    <span>Kars • Merkez</span>
+                    <span class="badge">Tarihi Yerler</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Ece Güneş</p>
+                    <p><strong>GEZİLEN YER:</strong> Ani Harabeleri</p>
+                    <p><strong>FİKİR:</strong> Doğu Ekspresi ile gidip karlar altındaki antik şehri gezmek unutulmazdı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: Kış</span>
+                </div>
+            </div>
+
+            <!-- Kart 16 -->
+            <div class="place-card sehir">
+                <div class="place-card-header">
+                    <span>Gaziantep • Şehitkamil</span>
+                    <span class="badge">Şehir & Kültür</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Oğuzhan Erdem</p>
+                    <p><strong>GEZİLEN YER:</strong> Zeugma Mozaik Müzesi</p>
+                    <p><strong>FİKİR:</strong> Çingene Kızı mozaiği ve şehrin eşsiz mutfak kültürü için 2 gün yetmedi.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: İlkbahar / Sonbahar</span>
+                </div>
+            </div>
+
+            <!-- Kart 17 -->
+            <div class="place-card plaj">
+                <div class="place-card-header">
+                    <span>İzmir • Çeşme</span>
+                    <span class="badge">Plaj & Deniz</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Selin Yalçın</p>
+                    <p><strong>GEZİLEN YER:</strong> Ilıca Plajı & Alaçatı</p>
+                    <p><strong>FİKİR:</strong> Sığ ve sıcak termal deniz suyu çok keyifli, akşamı da Alaçatı sokakları çok canlı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★☆</span>
+                    <span>En İyi: Yaz</span>
+                </div>
+            </div>
+
+            <!-- Kart 18 -->
+            <div class="place-card sehir">
+                <div class="place-card-header">
+                    <span>Bursa • Yıldırım</span>
+                    <span class="badge">Şehir & Kültür</span>
+                </div>
+                <div class="place-card-body">
+                    <p><strong>İSİM:</strong> Tolga Kara</p>
+                    <p><strong>GEZİLEN YER:</strong> Cumalıkızık Köyü</p>
+                    <p><strong>FİKİR:</strong> 700 yıllık Osmanlı köyünde rengarenk evlerin arasında serpme kahvaltı harikaydı.</p>
+                </div>
+                <div class="place-card-footer">
+                    <span>★★★★★</span>
+                    <span>En İyi: İlkbahar</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

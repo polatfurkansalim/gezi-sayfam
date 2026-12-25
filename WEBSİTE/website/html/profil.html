@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gezi Sayfam - Profil</title>
+    <link rel="stylesheet" href="../css/profil.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">ANA SAYFA</a>
+            <a href="harita.html">HARİTA</a>
+            <a href="yerlistesi.html">YER LİSTESİ</a>
+            <a href="hakkimda.html">HAKKIMDA</a>
+            <a href="index.html#iletisim">İLETİŞİM</a>
+            <a href="profil.html">PROFİL</a>
+            <button id="mod-buton">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <div class="banner">PROFİL</div>
+
+    <div class="container">
+        <!-- Üst Profil Kartı -->
+        <div class="profile-header">
+            <div class="profile-user">
+                <img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=300&q=80" alt="Kerem Yılmaz">
+                <div class="user-details">
+                    <h2>Kerem Yılmaz <span class="verified-badge">Gezgin</span></h2>
+                    <p class="user-bio">Türkiye'nin gizli koylarını, antik kentlerini ve yaylalarını keşfedip fotoğraflıyorum. 📍 İstanbul</p>
+                    <div class="profile-stats">
+                        <span><strong>24</strong> Rota</span>
+                        <span><strong>18</strong> Şehir</span>
+                        <span><strong id="takipci-sayi">1420</strong> Takipçi</span>
+                        <button id="takip-buton" type="button">+ Takip Et</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-actions">
+                <!-- Sadece CSS ile Değişen Takip Et Butonu -->
+                <input type="checkbox" id="takip-toggle" class="hidden-check">
+                <label for="takip-toggle" class="btn-follow">
+                    <span class="text-follow">+ Takip Et</span>
+                    <span class="text-following">✓ Takip Ediliyor</span>
+                </label>
+
+                <a href="index.html#iletisim" class="btn-gray">Mesaj</a>
+            </div>
+        </div>
+
+        <!-- Kazanılan Seyahat Rozetleri -->
+        <div class="badges-section">
+            <div class="section-label">Kazanılan Rozetler</div>
+            <div class="badges-row">
+                <div class="badge-card">📸 <strong>Fotoğraf Avcısı</strong> (50+ Kare)</div>
+                <div class="badge-card">🏔️ <strong>Yayla Kaşifi</strong> (Karadeniz Turu)</div>
+                <div class="badge-card">🏛️ <strong>Tarih Meraklısı</strong> (10 Antik Kent)</div>
+                <div class="badge-card">🏖️ <strong>Sahil Tutkunu</strong> (Ege & Akdeniz)</div>
+            </div>
+        </div>
+
+        <!-- Fotoğraflı Gezdiğim Yerler -->
+        <div class="section-label">GEZDİĞİM YERLER (6)</div>
+        <div class="works-grid">
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Ege Kıyıları">
+                <div class="work-info">
+                    <h4>Ege Kıyıları Gezi Rehberi</h4>
+                    <p>Kaş, Fethiye ve Bodrum koylarını kapsayan 7 günlük rota notları.</p>
+                    <span class="work-date">Ağustos 2026</span>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=600&q=80" alt="İstanbul">
+                <div class="work-info">
+                    <h4>İstanbul Tarihi Yarımada Turu</h4>
+                    <p>Ayasofya, Sultanahmet ve Kapalıçarşı yürüyüş rotası.</p>
+                    <span class="work-date">Eylül 2026</span>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Karadeniz Yaylaları">
+                <div class="work-info">
+                    <h4>Karadeniz Yaylaları Fotoğraf Serisi</h4>
+                    <p>Uzungöl, Ayder ve Pokut yaylalarından bulut denizi kareleri.</p>
+                    <span class="work-date">Temmuz 2026</span>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=600&q=80" alt="Kapadokya">
+                <div class="work-info">
+                    <h4>Kapadokya Balon & Vadi Günlüğü</h4>
+                    <p>Göreme ve Ihlara Vadisi'nde 3 günlük keşif rehberi.</p>
+                    <span class="work-date">Mayıs 2026</span>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=600&q=80" alt="Mardin">
+                <div class="work-info">
+                    <h4>Eski Mardin Taş Evler Rotası</h4>
+                    <p>Mezopotamya manzarası eşliğinde kültür ve gastronomi gezisi.</p>
+                    <span class="work-date">Ekim 2026</span>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80" alt="Yedigöller">
+                <div class="work-info">
+                    <h4>Yedigöller Sonbahar Kampı</h4>
+                    <p>Bolu ormanlarında hafta sonu doğa yürüyüşü ve kamp deneyimi.</p>
+                    <span class="work-date">Kasım 2026</span>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="../js/script.js"></script>
+</body>
+</html>

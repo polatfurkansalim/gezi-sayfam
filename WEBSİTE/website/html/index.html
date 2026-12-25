@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gezi Sayfam - Ana Sayfa</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">ANA SAYFA</a>
+            <a href="harita.html">HARİTA</a>
+            <a href="yerlistesi.html">YER LİSTESİ</a>
+            <a href="hakkimda.html">HAKKIMDA</a>
+            <a href="#iletisim">İLETİŞİM</a>
+            <a href="profil.html">PROFİL</a>
+            <button id="mod-buton">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <div class="banner">GEZİ SAYFAM</div>
+
+    <div class="container">
+        <div class="hero-grid">
+            <div class="box-gray">
+                <h3>AÇIKLAMA</h3>
+                <p>Türkiye'nin ve dünyanın dört bir yanından gezi rotaları, keşif notları ve seyahat deneyimleri.</p>
+            </div>
+
+            <!-- Sadece CSS ile Sürekli Değişen Fotoğraf Alanı -->
+            <div class="photo-banner">
+                <div class="css-slider">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Akdeniz Sahilleri">
+                    <img src="https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=900&q=80" alt="Kapadokya Balonlar">
+                    <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80" alt="İstanbul Tarihi Yarımada">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Karadeniz Yaylaları">
+                </div>
+            </div>
+
+            <div class="box-gray form-mini">
+        <h3>GEZİ EKLEME</h3>
+        <form action="yerlistesi.html">
+            <input id="yer-kutu" type="text" name="yer" placeholder="Gezilen Yer" required>
+            <input id="fikir-kutu" type="text" name="fikir" placeholder="Kısa Fikir" required>
+            <button id="ekle-buton" type="button">Ekle</button>
+            <p id="uyari"></p>
+        </form>
+        <ul id="gezi-listesi"></ul>
+    </div> <!-- 1. kapanış: form-mini için -->
+</div>     <!-- 2. kapanış: üst satırı (3'lü kutu) kapatır -->
+
+        <!-- Genişletilmiş Gezilecek Yerler Bölümü -->
+        <section class="preview-section">
+            <div class="preview-header">
+                <h2>Gezilecek Yerler</h2>
+                <p>Şehir, plaj ve doğa rotalarını keşfet</p>
+            </div>
+
+            <div class="preview-cards">
+                <div class="mini-card">
+                    <div class="mini-card-top bg-mint"></div>
+                    <h4>Kaputaş Plajı</h4>
+                    <p>Kaş, Antalya • Plaj</p>
+                </div>
+                <div class="mini-card">
+                    <div class="mini-card-top bg-peach"></div>
+                    <h4>Ayasofya</h4>
+                    <p>Fatih, İstanbul • Tarihi</p>
+                </div>
+                <div class="mini-card">
+                    <div class="mini-card-top bg-lavender"></div>
+                    <h4>Kapadokya</h4>
+                    <p>Nevşehir • Doğa</p>
+                </div>
+                <div class="mini-card">
+                    <div class="mini-card-top bg-sky"></div>
+                    <h4>Pamukkale Travertenleri</h4>
+                    <p>Denizli • Doğa & Tarih</p>
+                </div>
+                <div class="mini-card">
+                    <div class="mini-card-top bg-sand"></div>
+                    <h4>Efes Antik Kenti</h4>
+                    <p>Selçuk, İzmir • Tarihi</p>
+                </div>
+                <div class="mini-card">
+                    <div class="mini-card-top bg-forest"></div>
+                    <h4>Uzungöl</h4>
+                    <p>Çaykara, Trabzon • Yayla</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- İLETİŞİM BÖLÜMÜ -->
+        <section id="iletisim" class="contact-section">
+            <h2>İLETİŞİM & PROFİL BİLGİLERİ</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">E-posta: ornek@gezisayfam.com</div>
+                    <div class="info-item">Telefon: +90 555 000 00 00</div>
+                    <div class="info-item">Konum: İstanbul, Türkiye</div>
+                </div>
+
+                <form class="contact-form" action="#iletisim">
+                    <label for="mesaj"><strong>Yapımcıya Mesaj & Öneri</strong></label>
+                    <textarea id="mesaj" placeholder="Mesajınızı veya rota önerinizi buraya yazın..." required></textarea>
+                    <button type="submit">Gönder</button>
+                </form>
+            </div>
+        </section>
+    </div>
+<script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #10e052;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #0cc446;
+}
+
+.banner {
+    background-color: #bef29b;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.box-gray {
+    background-color: #d9d9d9;
+    padding: 20px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 280px;
+}
+
+.box-gray p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Sadece CSS ile Otomatik Değişen Resim Alanı */
+.photo-banner {
+    border-radius: 6px;
+    overflow: hidden;
+    height: 280px;
+    background-color: #d9d9d9;
+}
+
+.css-slider {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    animation: slaytGecisi 16s infinite;
+}
+
+.css-slider img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slaytGecisi {
+    0%, 20%   { transform: translateX(0%); }
+    25%, 45%  { transform: translateX(-25%); }
+    50%, 70%  { transform: translateX(-50%); }
+    75%, 95%  { transform: translateX(-75%); }
+    100%      { transform: translateX(0%); }
+}
+
+.form-mini input, .form-mini button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+.form-mini button {
+    background-color: #2eb82e;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-mini button:hover {
+    background-color: #249624;
+}
+
+/* Gezilecek Yerler Kartları */
+.preview-section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.preview-header {
+    margin-bottom: 18px;
+}
+
+.preview-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.preview-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.mini-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #fafafa;
+    transition: transform 0.2s;
+}
+
+.mini-card:hover {
+    transform: translateY(-3px);
+}
+
+.mini-card p {
+    font-size: 13px;
+    color: #555;
+    margin-top: 4px;
+}
+
+.mini-card-top {
+    height: 75px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.bg-mint { background-color: #d8f3e5; }
+.bg-peach { background-color: #fbe4df; }
+.bg-lavender { background-color: #e7e0fa; }
+.bg-sky { background-color: #dceefb; }
+.bg-sand { background-color: #f9efd6; }
+.bg-forest { background-color: #dcedc8; }
+
+/* İletişim Bölümü */
+.contact-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-item {
+    background-color: #d9d9d9;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.contact-form {
+    background-color: #d9d9d9;
+    padding: 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    resize: none;
+}
+
+.contact-form button {
+    background-color: #38b01c;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hero-grid, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Karanlık Mod Buton Stili */
+#mod-buton {
+    background-color: #222;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Aktifken Uygulanacak Stiller */
+.karanlik {
+    background-color: #1C2B24;
+    color: #ffffff;
+}
+
+.karanlik header {
+    background-color: #111a16;
+}
+
+.karanlik #mod-buton {
+    background-color: #f4f6f5;
+    color: #000000;
+}

@@ -1,0 +1,279 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #10e052;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #0cc446;
+}
+
+.banner {
+    background-color: #bef29b;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+/* Üst Profil Kartı */
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 28px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-user {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.avatar {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #10e052;
+}
+
+.user-details h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+}
+
+.verified-badge {
+    background-color: #bef29b;
+    color: #1b5e20;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+.user-bio {
+    color: #555;
+    font-size: 14px;
+    margin-top: 4px;
+    max-width: 520px;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 18px;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Butonlar ve CSS Takip Et Geçişi */
+.profile-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.hidden-check {
+    display: none;
+}
+
+.btn-follow {
+    background-color: #d9d9d9;
+    color: #000;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s;
+}
+
+.btn-follow:hover {
+    background-color: #c8c8c8;
+}
+
+.text-following {
+    display: none;
+}
+
+.hidden-check:checked + .btn-follow {
+    background-color: #38b01c;
+    color: #ffffff;
+}
+
+.hidden-check:checked + .btn-follow .text-follow {
+    display: none;
+}
+
+.hidden-check:checked + .btn-follow .text-following {
+    display: inline;
+}
+
+.btn-gray {
+    background-color: #d9d9d9;
+    color: #000;
+    text-decoration: none;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.btn-gray:hover {
+    background-color: #c8c8c8;
+}
+
+/* Rozetler */
+.section-label {
+    background-color: #d9d9d9;
+    display: inline-block;
+    padding: 8px 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.badges-section {
+    margin-bottom: 30px;
+}
+
+.badges-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.badge-card {
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    border-left: 4px solid #38b01c;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+/* Fotoğraflı Gezdiğim Yerler Kartları */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 22px;
+}
+
+.work-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+    transition: transform 0.2s;
+}
+
+.work-card:hover {
+    transform: translateY(-4px);
+}
+
+.work-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.work-info {
+    padding: 16px;
+}
+
+.work-info h4 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.work-info p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.work-date {
+    display: inline-block;
+    background-color: #f0f2f1;
+    color: #444;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+/* Karanlık Mod Buton Stili */
+#mod-buton {
+    background-color: #222;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Aktifken Uygulanacak Stiller */
+.karanlik {
+    background-color: #1C2B24;
+    color: #ffffff;
+}
+
+.karanlik header {
+    background-color: #111a16;
+}
+
+.karanlik #mod-buton {
+    background-color: #f4f6f5;
+    color: #000000;
+}

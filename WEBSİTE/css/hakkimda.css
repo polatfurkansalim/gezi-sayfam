@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #10e052;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #0cc446;
+}
+
+.banner {
+    background-color: #bef29b;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+
+.about-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.photo-box {
+    background-color: #d9d9d9;
+    height: 240px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cv-box {
+    background-color: #38b01c;
+    color: #ffffff;
+    height: 240px;
+    padding: 22px 25px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.cv-box h3 {
+    font-size: 20px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    padding-bottom: 6px;
+    margin-bottom: 4px;
+}
+
+.cv-box p {
+    font-size: 14px;
+}
+
+.about-section-title {
+    background-color: #d9d9d9;
+    display: inline-block;
+    padding: 8px 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.about-content {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.about-content ul {
+    padding-left: 20px;
+}
+
+.mt-8 {
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .about-top {
+        grid-template-columns: 1fr;
+    }
+}
+/* Karanlık Mod Buton Stili */
+#mod-buton {
+    background-color: #222;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Aktifken Uygulanacak Stiller */
+.karanlik {
+    background-color: #1C2B24;
+    color: #ffffff;
+}
+
+.karanlik header {
+    background-color: #111a16;
+}
+
+.karanlik #mod-buton {
+    background-color: #f4f6f5;
+    color: #000000;
+}

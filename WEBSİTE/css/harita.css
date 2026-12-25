@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #222;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #10e052;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #0cc446;
+}
+
+.banner {
+    background-color: #bef29b;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+
+.map-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Büyük Kare Harita */
+.map-square {
+    width: 450px;
+    height: 450px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 5px solid #10e052;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.map-square iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* 20 Rota Listesi Alanı */
+.map-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.map-sidebar h3 {
+    font-size: 20px;
+}
+
+.routes-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-height: 410px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+.route-item {
+    background-color: #d9d9d9;
+    padding: 12px 15px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+}
+
+.route-item span {
+    font-size: 13px;
+    color: #444;
+    margin-top: 3px;
+}
+
+@media (max-width: 900px) {
+    .map-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .map-square {
+        width: 100%;
+        max-width: 450px;
+        height: 380px;
+    }
+
+    .routes-list {
+        grid-template-columns: 1fr;
+        max-height: none;
+    }
+}
+/* Karanlık Mod Buton Stili */
+#mod-buton {
+    background-color: #222;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Karanlık Mod Aktifken Uygulanacak Stiller */
+.karanlik {
+    background-color: #1C2B24;
+    color: #ffffff;
+}
+
+.karanlik header {
+    background-color: #111a16;
+}
+
+.karanlik #mod-buton {
+    background-color: #f4f6f5;
+    color: #000000;
+}

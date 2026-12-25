@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gezi Sayfam - Harita</title>
+    <link rel="stylesheet" href="../css/harita.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">ANA SAYFA</a>
+            <a href="harita.html">HARİTA</a>
+            <a href="yerlistesi.html">YER LİSTESİ</a>
+            <a href="hakkimda.html">HAKKIMDA</a>
+            <a href="index.html#iletisim">İLETİŞİM</a>
+            <a href="profil.html">PROFİL</a>
+            <button id="mod-buton">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <div class="banner">GEZİ HARİTASI</div>
+
+    <div class="container">
+        <div class="map-layout">
+            <!-- Büyük Kare Harita -->
+            <div class="map-square">
+                <iframe 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=25.5,35.8,44.8,42.2&layer=mapnik" 
+                    title="Türkiye Gezi Haritası">
+                </iframe>
+            </div>
+
+            <!-- 20 İşaretli Rota -->
+            <div class="map-sidebar">
+                <h3>İşaretli Rotalar (20)</h3>
+                <div class="routes-list">
+                    <div class="route-item">
+                        <strong>1. İstanbul</strong>
+                        <span>Tarihi Yarımada & Boğaz Hattı</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>2. Antalya</strong>
+                        <span>Kaş, Kaputaş & Likya Yolu</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>3. Nevşehir</strong>
+                        <span>Göreme & Ürgüp Vadileri</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>4. İzmir</strong>
+                        <span>Efes Antik Kenti & Şirince</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>5. Muğla</strong>
+                        <span>Ölüdeniz, Fethiye & Bodrum</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>6. Denizli</strong>
+                        <span>Pamukkale Travertenleri & Hierapolis</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>7. Trabzon</strong>
+                        <span>Uzungöl & Sümela Manastırı</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>8. Rize</strong>
+                        <span>Ayder Yaylası & Fırtına Deresi</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>9. Artvin</strong>
+                        <span>Karagöl & Borçka Yaylaları</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>10. Mardin</strong>
+                        <span>Eski Mardin & Dara Antik Kenti</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>11. Şanlıurfa</strong>
+                        <span>Göbeklitepe & Balıklıgöl</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>12. Gaziantep</strong>
+                        <span>Zeugma Müzesi & Tarihi Çarşı</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>13. Çanakkale</strong>
+                        <span>Truva Antik Kenti & Bozcaada</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>14. Balıkesir</strong>
+                        <span>Cunda Adası & Kazdağları</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>15. Bolu</strong>
+                        <span>Yedigöller & Abant Gölü</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>16. Karabük</strong>
+                        <span>Safranbolu Tarihi Evleri</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>17. Kars</strong>
+                        <span>Ani Harabeleri & Çıldır Gölü</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>18. Van</strong>
+                        <span>Akdamar Adası & Van Gölü</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>19. Adıyaman</strong>
+                        <span>Nemrut Dağı Milli Parkı</span>
+                    </div>
+                    <div class="route-item">
+                        <strong>20. Bursa</strong>
+                        <span>Uludağ & Cumalıkızık Köyü</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="../js/script.js"></script>
+</body>
+</html>
